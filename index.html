@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="ro">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Honor</title>
+<style>
+:root{color-scheme:dark;--ink:#f3dfba;--gold:#d2a461;--wood:#302017}
+*{box-sizing:border-box}body{margin:0;background:#160f0c;color:var(--ink);font-family:Georgia,serif}
+main{max-width:1040px;margin:auto;padding:18px clamp(12px,3vw,34px) 30px}header{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}h1{font-variant:small-caps;font-size:clamp(28px,5vw,52px);line-height:1;margin:0;color:#f8dfae}#progress{font:13px system-ui;color:var(--gold)}
+.scene{position:relative;border:1px solid #986842;border-radius:10px 10px 0 0;overflow:hidden;background:#342016}.scene canvas{display:block;width:100%;height:auto;aspect-ratio:2.25;object-fit:cover}.scene button{position:absolute;bottom:12px;left:12px;background:#261911e8}.scene canvas.zoom{cursor:zoom-out}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:13px;background:linear-gradient(125deg,#503323,#281911 72%);padding:14px;border:1px solid #986842;border-top:4px solid #a77447;border-radius:0 0 10px 10px}
+section{padding:14px;background:#211610;border:1px solid #795235;border-radius:7px}h2{margin:0 0 5px;font-size:22px}p{margin:9px 0;line-height:1.45}.minor{color:#e3bc7d;font:13px system-ui}.paper{background:#ebd7ad;color:#362418;border-color:#c59659}.paper .minor{color:#684127}.paper button{background:#f6e7c5;color:#482c1c;border-color:#936838}.paper button[aria-pressed=true]{background:#624129;color:#fff0cb}
+button{font:600 14px system-ui;color:var(--ink);background:#493022;border:1px solid #ad7c52;padding:8px 11px;border-radius:5px;cursor:pointer;min-height:42px}button:hover:not(:disabled){filter:brightness(1.2)}button:focus-visible{outline:3px solid #77bfe2;outline-offset:2px}button:disabled{opacity:.52;cursor:default}.buttons{display:flex;flex-wrap:wrap;gap:6px}.questions{display:grid;gap:6px;margin:8px 0}.questions button{text-align:left}
+footer{grid-column:1/-1;border-top:1px solid #937051;padding-top:9px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#free{background:#304b3a}#guilty{background:#743e2d}dialog{width:min(92vw,520px);padding:24px;background:#2b1c14;color:var(--ink);border:1px solid var(--gold);border-radius:9px}dialog::backdrop{background:#110a07bf}#result h2{font-size:31px}body.strike .scene{animation:hit .28s ease-out}@keyframes hit{40%{filter:brightness(1.25);transform:translateY(3px)}}
+@media(max-width:650px){main{padding-top:12px}.scene canvas{aspect-ratio:1.65}.desk{grid-template-columns:1fr;padding:9px;gap:9px}section{padding:11px}}
+@media(prefers-reduced-motion:reduce){body.strike .scene{animation:none}}
+</style>
+<main>
+<header><h1>Your Honor</h1><span id="progress"></span></header>
+<div class="scene">
+<canvas id="court" width="900" height="400" role="img" aria-label="Sala de judecată, cu suspectul la pupitrul din față și ciocanul pe birou."></canvas>
+<button id="zoom" aria-pressed="false" type="button">Observă suspectul</button>
+</div>
+<div class="desk">
+<section aria-labelledby="case-name">
+<h2 id="case-name"></h2><div class="minor" id="suspect"></div>
+<p id="statement"></p><button id="listen" type="button">Ascultă declarația</button>
+<div class="questions" id="questions" aria-label="Întrebări pentru suspect"></div>
+<p id="reaction" class="minor" aria-live="polite" hidden></p>
+</section>
+<section class="paper" aria-labelledby="file-title">
+<h2 id="file-title">Dosarul</h2>
+<div class="buttons" id="pages" aria-label="Filele dosarului"></div>
+<p id="evidence" aria-live="polite"></p>
+</section>
+<footer><span class="minor" id="status" aria-live="polite"></span>
+<div class="buttons"><button id="free" disabled>Liber</button><button id="guilty" disabled>Vinovat</button></div></footer>
+</div>
+</main>
+<dialog id="result" aria-labelledby="truth-title"><div class="minor" id="outcome"></div><h2 id="truth-title"></h2><p id="truth"></p><p id="score"></p><button id="next" autofocus></button></dialog>
+<script>
+'use strict';
+const cases = [
+  {
+    title: 'Aluat cu premeditare', name: 'Matei Cocă', role: 'ucenic brutar',
+    charge: 'A luat trofeul de aur al brutăriei?',
+    statement: '„Nici n-am intrat în depozit. Am alergie spirituală la gluten. Dacă văd un covrig, îmi scade aura.”',
+    pages: [
+      'Depozitul a fost deschis la 06:12 cu ecusonul 07, repartizat lui Matei. Ecusonul are o zgârietură în formă de semilună.',
+      'Trofeul a fost găsit în dulapul lui Matei, învelit într-un sac albastru de făină. Făina din depozit are particule albastre de la ambalaj.',
+      'Paznicul l-a văzut intrând singur cu ecusonul la gât și ieșind cu un sac albastru.'
+    ],
+    questions: [
+      ['De ce ai făină pe guler?', '„E pudră de talc. Cu… particule decorative albastre.”', 'Își mută privirea spre umărul stâng.'],
+      ['Unde era ecusonul tău la 06:12?', '„L-am pierdut ieri. Adică îl port și acum, dar poate s-a pierdut spiritual.”', 'Își strânge buzele.']
+    ],
+    guilty: true,
+    truth: 'Matei a intrat cu ecusonul său și a ascuns trofeul în dulap. A vrut să-l folosească drept greutate pentru presa de sandvișuri. Sacul, jurnalul de acces și mărturia paznicului leagă aceeași persoană de furt.',
+    skin: '#dba16f', hair: '#493025', jacket: '#777049', mark: 'flour', sweat: true,
+    detail: 'Pe guler se văd urme deschise, cu puncte albastre.'
+  },
+  {
+    title: 'Ton cu diamante', name: 'Doru Marin', role: 'marinar',
+    charge: 'A furat pungile cu bijuterii din port?',
+    statement: '„Le-a înghițit un ton. Avea și privirea aia de pește care tocmai și-a rezolvat pensia.”',
+    pages: [
+      'Două pungi au căzut în bazin la 11:20 când s-a rupt chinga macaralei. Camera îl arată pe Doru pe puntea opusă.',
+      'Veterinarul a extras pur și simplu pungile din stomacul tonului. Sigiliile și numerele de inventar coincid cu procesul-verbal.',
+      'Macaragiul a văzut căderea pungilor și tonul care a sărit după ele. Vesta lui Doru era udă de la un furtun spart.'
+    ],
+    questions: [
+      ['De ce îți tremură pleoapa?', '„Mă ustură sarea. Am stat în fața furtunului cât a durat să găsim robinetul.”', 'Clipește repetat.'],
+      ['Cum ai văzut tonul de pe puntea opusă?', '„Purtam binoclu. Mă uitam după pescărușul care îmi furase micul dejun.”', 'Își îndreaptă privirea către cameră.']
+    ],
+    guilty: false,
+    truth: 'Tonul chiar a înghițit pungile. Sigiliile intacte confirmă traseul, iar camera arată că Doru n-a atins marfa. Sarea și apa de pe vestă provin din incidentul cu furtunul.',
+    skin: '#ba825c', hair: '#243336', jacket: '#426478', mark: 'water', sweat: true,
+    detail: 'Vesta este udă pe un umăr. Pleoapa dreaptă tresare.'
+  },
+  {
+    title: 'Rața din turn', name: 'Lia Clopot', role: 'ceasornicar',
+    charge: 'A înlocuit clopotul primăriei cu o rață mecanică?',
+    statement: '„Am alunecat în turn și m-am lovit la ceafă. Apoi am plecat. Rațele mecanice sunt specialitatea altcuiva.”',
+    pages: [
+      'Camera din turn arată o persoană cu eșarfă vișinie lovindu-se cu fruntea de muchia raftului, în timp ce ridică mecanismul în locaș.',
+      'Rața recuperată are numărul de serie 014, trecut în registrul Liei la rubrica «prototip, unicat»; vechiul clopot a fost găsit în atelierul ei.',
+      'Îngrijitoarea turnului a văzut-o pe Lia urcând cu o cutie pe care scria «MĂCĂNE LA FIX».'
+    ],
+    questions: [
+      ['Unde te-ai lovit, mai exact?', '„La ceafă. La… ceafa din față.”', 'Ridică sprâncenele și își atinge fruntea.'],
+      ['Cum a ajuns clopotul în atelierul tău?', '„L-am luat la uns. Rața era un clopot de rezervă. Cu cioc.”', 'Se uită în jos înainte să răspundă.']
+    ],
+    guilty: true,
+    truth: 'Lia a înlocuit clopotul ca să testeze dacă rața putea măcăni exact la fiecare oră. Filmarea, seria dispozitivului și clopotul din atelier confirmă schimbul.',
+    skin: '#e3aa82', hair: '#5b3528', jacket: '#703744', mark: 'bump', sweat: false,
+    detail: 'Se vede un cucui chiar deasupra sprâncenei.'
+  }
+];
+const get = id => document.getElementById(id);
+const court = get('court');
+const ctx = court.getContext('2d');
+const pages = ['Poliție', 'Probe', 'Martori'];
+let index = 0;
+let score = 0;
+let asked = new Set();
+let seen = new Set();
+let listening = false;
+let observed = false;
+let zoom = false;
+let ruled = false;
+let reaction = null;
+let impactAt = -1000;
+let resultTimer;
+let audio;
+
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const current = () => cases[index];
+
+function buttons(container, labels, onClick) {
+  get(container).replaceChildren(...labels.map((label, i) => {
+    const button = document.createElement('button');
+    button.textContent = label;
+    button.addEventListener('click', () => onClick(i, button));
+    return button;
+  }));
+}
+
+function update() {
+  const ready = listening && observed && seen.size > 0 && asked.size === 2;
+  get('free').disabled = get('guilty').disabled = ruled || !ready;
+  get('status').textContent = ruled ? 'Verdict pronunțat' :
+    !listening ? 'Ascultă declarația pentru a începe.' :
+    !observed ? 'Privește suspectul de aproape.' :
+    !seen.size ? 'Deschide o filă din dosar.' :
+    asked.size < 2 ? 'Întrebări adresate: ' + asked.size + ' / 2' :
+    'Poți pronunța verdictul.';
+  for (const button of get('questions').children) button.disabled = !listening || ruled;
+}
+
+function speak(line) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const voice = window.speechSynthesis.getVoices().find(item => /^ro([-_]|$)/i.test(item.lang));
+  if (!voice) return;
+  const utterance = new SpeechSynthesisUtterance(line);
+  utterance.lang = 'ro-RO';
+  utterance.voice = voice;
+  utterance.rate = 0.94;
+  window.speechSynthesis.speak(utterance);
+}
+
+function openCase() {
+  clearTimeout(resultTimer);
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  const data = current();
+  asked = new Set();
+  seen = new Set();
+  listening = observed = zoom = ruled = false;
+  reaction = null;
+  impactAt = -1000;
+  get('progress').textContent = 'Dosar ' + (index + 1) + ' / ' + cases.length;
+  get('case-name').textContent = data.title;
+  get('suspect').textContent = data.name + ' · ' + data.role;
+  get('statement').textContent = data.charge;
+  get('listen').textContent = 'Ascultă declarația';
+  get('reaction').hidden = true;
+  get('evidence').textContent = 'Alege o filă.';
+  get('zoom').setAttribute('aria-pressed', 'false');
+  get('zoom').textContent = 'Observă suspectul';
+  buttons('questions', data.questions.map(pair => pair[0]), (i, button) => {
+    const [, answer, cue] = data.questions[i];
+    asked.add(i);
+    button.setAttribute('aria-pressed', 'true');
+    reaction = i;
+
+    get('statement').textContent = answer;
+    get('reaction').textContent = cue;
+    get('reaction').hidden = false;
+    speak(answer);
+    update();
+  });
+  buttons('pages', pages, (i, button) => {
+    seen.add(i);
+    for (const other of get('pages').children) other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
+    get('evidence').textContent = data.pages[i];
+    update();
+  });
+  for (const button of [...get('pages').children, ...get('questions').children]) button.setAttribute('aria-pressed', 'false');
+  update();
+}
+
+get('listen').addEventListener('click', () => {
+  listening = true;
+  reaction = null;
+  const spokenLine = current().statement;
+  get('statement').textContent = spokenLine;
+  get('reaction').hidden = true;
+  get('listen').textContent = 'Reia declarația';
+  speak(spokenLine);
+  update();
+});
+
+get('zoom').addEventListener('click', () => {
+  zoom = !zoom;
+  if (zoom) observed = true;
+  get('zoom').setAttribute('aria-pressed', String(zoom));
+  get('zoom').textContent = zoom ? 'Înapoi la sală' : 'Observă suspectul';
+  court.setAttribute('aria-label', zoom ? current().detail : 'Sala de judecată cu suspectul la pupitru.');
+  update();
+});
+
+function gavelSound() {
+  try {
+    audio ??= new AudioContext();
+    if (audio.state === 'suspended') void audio.resume().catch(() => {});
+    const length = Math.ceil(audio.sampleRate * 0.21);
+    const sample = audio.createBuffer(1, length, audio.sampleRate);
+    const points = sample.getChannelData(0);
+    for (let i = 0; i < length; i++) {
+      const t = i / audio.sampleRate;
+      points[i] = Math.exp(-t * 38) * (Math.sin(t * 880) * 0.42 + (Math.random() - 0.5) * Math.exp(-t * 95));
+    }
+    const sound = audio.createBufferSource();
+    sound.buffer = sample;
+    sound.connect(audio.destination);
+    sound.start(audio.currentTime + 0.13);
+  } catch {}
+}
+
+function verdict(guilty) {
+  if (ruled || get('free').disabled) return;
+  ruled = true;
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  update();
+  const data = current();
+  const correct = guilty === data.guilty;
+  if (correct) score++;
+  impactAt = performance.now();
+  zoom = false;
+  gavelSound();
+  document.body.classList.add('strike');
+  get('outcome').textContent = correct ? 'Verdict corect' : 'Verdict greșit';
+  get('truth-title').textContent = data.guilty ? 'Adevărul · Vinovat' : 'Adevărul · Liber';
+  get('truth').textContent = data.truth;
+  get('score').textContent = 'Ai ales: ' + (guilty ? 'Vinovat' : 'Liber') + ' · Scor: ' + score + ' / ' + (index + 1);
+  get('next').textContent = index + 1 < cases.length ? 'Următorul dosar' : 'Joacă din nou';
+  resultTimer = setTimeout(() => {
+    document.body.classList.remove('strike');
+    get('result').showModal();
+  }, 280);
+}
+
+get('free').addEventListener('click', () => verdict(false));
+get('guilty').addEventListener('click', () => verdict(true));
+get('result').addEventListener('cancel', event => event.preventDefault());
+get('next').addEventListener('click', () => {
+  get('result').close();
+  index = (index + 1) % cases.length;
+  if (!index) score = 0;
+  openCase();
+  get('listen').focus();
+});
+function box(x, y, w, h, color) {
+  ctx.fillStyle = color;
+  ctx.fillRect(x, y, w, h);
+}
+
+function oval(x, y, w, h, color) {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.ellipse(x, y, w, h, 0, 0, Math.PI * 2);
+  ctx.fill();
+}
+
+function polygon(points, color) {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.moveTo(...points[0]);
+  for (const point of points.slice(1)) ctx.lineTo(...point);
+  ctx.closePath();
+  ctx.fill();
+}
+
+function wood(x, y, w, h, light, dark) {
+  const grain = ctx.createLinearGradient(x, y, x, y + h);
+  grain.addColorStop(0, light);
+  grain.addColorStop(1, dark);
+  box(x, y, w, h, grain);
+  for (let i = 3; i < h; i += 6) {
+    box(x + 2, y + i, w - 4, 1, i % 4 ? '#28120838' : '#df9a501f');
+  }
+}
+
+function portrait(time) {
+  const data = current();
+  const blink = !motion.matches && (time % 3700 < 105 ||
+    (index === 1 && reaction === 0 && time % 700 < 110));
+  const glance = reaction === null ? Math.sin(time / 1200) * 1.6 :
+    [[-6, 2], [3, 0], [0, 5]][index][reaction];
+  const down = index === 2 && reaction === 1 ? 3 : 0;
+  oval(0, 93, 108, 57, data.jacket);
+  box(-19, 33, 38, 48, data.skin);
+  polygon([[-35,53],[0,79],[35,53],[44,88],[0,100],[-43,88]], '#e4caa5');
+  polygon([[-9,80],[9,80],[11,119],[-11,119]], '#442923');
+  oval(-46, 2, 10, 15, data.skin);
+  oval(46, 2, 10, 15, data.skin);
+  oval(0,-5,47,61,data.skin);
+  oval(0,-43,46,24,data.hair);
+  polygon([[-45,-48],[-49,-11],[-40,-9],[-29,-52],[21,-62],[41,-23],[48,-10],[46,-44]], data.hair);
+  if (index === 1) {
+    box(-54,-65,108,15,'#25333a');
+    oval(0,-67,47,15,'#394956');
+    box(-54,-54,108,4,'#8d744e');
+  }
+  for (const side of [-1,1]) {
+    const x = side * 19;
+    const raised = index === 2 && reaction === 0 ? 5 : 0;
+    box(x-11,-18-raised,22,4,data.hair);
+    oval(x,-6,12,blink ? 1 : 5,'#fff0d5');
+    if (!blink) oval(x+glance,-6+down,3.2,3.5,'#28221d');
+  }
+  polygon([[0,-6],[-6,17],[8,17]],'#8e523a77');
+  oval(0,31,reaction === 1 ? 10 : 14,listening && !motion.matches && time % 480 < 140 ? 3.5 : 1.7,'#62392d');
+  if (data.sweat) {
+    const y = -23 + (time % 2200) / 85;
+    oval(37,y,2.8,5,'#c5e0de');
+  }
+  if (data.mark === 'flour') {
+    for (let i = 0; i < 11; i++) oval(-26 + Math.sin(i * 3) * 10,68 + i * 1.45,3,2,i % 4 ? '#fff4df' : '#3b6591');
+  }
+  if (data.mark === 'water') oval(52,76,21,10,'#273c4a');
+  if (data.mark === 'bump') oval(21,-30,10,7,'#b16b64');
+}
+
+function draw(now) {
+  const time = motion.matches ? 500 : now;
+  const room = ctx.createRadialGradient(450,100,30,450,170,510);
+  room.addColorStop(0,'#b98757');
+  room.addColorStop(0.55,'#644027');
+  room.addColorStop(1,'#221511');
+  box(0,0,900,400,room);
+  for (let x = 50; x < 900; x += 100) {
+    wood(x,18,70,186,'#553825','#332017');
+    box(x+5,24,60,170,'#d596511e');
+  }
+  wood(0,196,900,38,'#784b2e','#352015');
+  polygon([[0,235],[900,235],[900,400],[0,400]],'#533524');
+  for (const x of [-300,0,300,600,900,1200]) polygon([[450,232],[x,400],[x+3,400]], '#27170f');
+  for (const side of [-1,1]) {
+    const x = 450 + side * 210;
+    oval(x,110,52,56,'#e3a96d17');
+    box(x-3,90,6,37,'#b87c45');
+    polygon([[x-16,81],[x+16,81],[x+23,107],[x-23,107]],'#ecc086');
+  }
+  if (zoom) {
+    ctx.save();
+    ctx.translate(450,208);
+    ctx.scale(2.55,2.55);
+    portrait(time);
+    ctx.restore();
+  } else {
+    oval(450,286,183,23,'#22140f66');
+    ctx.save();
+    ctx.translate(450,153);
+    portrait(time);
+    ctx.restore();
+    wood(308,222,284,18,'#ae7548','#59351f');
+    wood(322,240,256,67,'#835335','#422918');
+    box(340,250,220,47,'#b37b473c');
+    polygon([[0,321],[900,321],[900,400],[0,400]],'#794d32');
+    wood(0,323,900,77,'#936140','#4d2e1e');
+    polygon([[357,335],[447,340],[542,332],[552,380],[449,388],[345,379]],'#e3c69a');
+    polygon([[448,340],[452,340],[451,388],[447,388]],'#af885e');
+    for (let y = 350; y < 376; y += 7) {
+      box(372,y,59,1,'#9b7958');
+      box(466,y,59,1,'#9b7958');
+    }
+    const elapsed = now - impactAt;
+    const strike = elapsed < 280 && !motion.matches ? Math.sin(elapsed / 280 * Math.PI) : 0;
+    oval(632,376,50,15,'#321e15');
+    oval(632,373,50,11,'#5b3525');
+    ctx.save();
+    ctx.translate(685,360);
+    ctx.rotate(0.34 + strike * 0.9);
+    wood(-68,-6,120,13,'#a56a43','#3b2117');
+    wood(-70,-26,39,49,'#9d6340','#44251b');
+    box(-63,-26,6,49,'#cf9a54');
+    box(-43,-26,6,49,'#cf9a54');
+    ctx.restore();
+  }
+  requestAnimationFrame(draw);
+}
+openCase();
+requestAnimationFrame(draw);
+</script>
+</html>
