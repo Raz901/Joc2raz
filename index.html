@@ -97,12 +97,3326 @@ const cases = [
     detail: 'Se vede un cucui chiar deasupra sprâncenei.'
   }
 ];
+const extraCases = [
+  {
+    "title": "Salamul de ipsos",
+    "name": "Tina",
+    "role": "",
+    "charge": "A înlocuit exponatul comestibil?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că a rămas singură la masa juriului.",
+      "A fost depusă ca probă: mulajul poartă marcajul atelierului ei.",
+      "Jurata a găsit salamul original în rucsacul Tinei."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că a rămas singură la masa juriului. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Voia ca juriul să guste mai târziu, la aniversarea ei.",
+    "skin": "#dba16f",
+    "hair": "#243336",
+    "jacket": "#4e4b68",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Scara spre nimic",
+    "name": "Elena",
+    "role": "",
+    "charge": "A demontat ultima treaptă?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că treapta figura în registrul de reparații.",
+      "A fost depusă ca probă: fișa atelierului și fotografiile la preluare.",
+      "Meșterul a venit cu o oră înainte să intre Elena."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că treapta figura în registrul de reparații. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Meșterul a luat treapta la reparat.",
+    "skin": "#ba825c",
+    "hair": "#5b3528",
+    "jacket": "#85614b",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Ecoul de vânzare",
+    "name": "Gigi",
+    "role": "",
+    "charge": "A încasat pentru un tur fictiv?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că chitanțele poartă codul tarabei lui.",
+      "A fost depusă ca probă: afișul „ecou garantat” și registrul lui de încasări.",
+      "Un turist l-a filmat încasând și încuind poarta."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că chitanțele poartă codul tarabei lui. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Vindea un tur într-o grotă închisă.",
+    "skin": "#dba16f",
+    "hair": "#493025",
+    "jacket": "#85614b",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Șapca din proiector",
+    "name": "Didi",
+    "role": "",
+    "charge": "A obturat proiectorul?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că numai Didi s-a apropiat de raft în pauză.",
+      "A fost depusă ca probă: șapca sa prinsă peste lentilă, fixată cu elastic.",
+      "Operatoarea l-a văzut agățând elasticul."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că numai Didi s-a apropiat de raft în pauză. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Voia o umbră uriașă în mijlocul filmului.",
+    "skin": "#e3aa82",
+    "hair": "#252122",
+    "jacket": "#4e4b68",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Sfeșnicul cu muștar",
+    "name": "Ilie",
+    "role": "",
+    "charge": "A luat sfeșnicul cofetăriei?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Din registru reiese că era în tura lui Ilie.",
+      "La inventar s-a găsit: sfeșnicul în lada lui, uns cu muștar.",
+      "Paznicul l-a văzut învelindu-l în șorț."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că era în tura lui Ilie. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Îl folosea drept suport pentru frigărui.",
+    "skin": "#e3aa82",
+    "hair": "#493025",
+    "jacket": "#806348",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Stâlpul care s-a culcat",
+    "name": "Amalia",
+    "role": "",
+    "charge": "A mutat stâlpul publicitar?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "La verificarea traseului s-a stabilit că baza stâlpului era corodată.",
+      "Echipa a documentat: fractura bazei și pământul răscolit de vânt.",
+      "Locatara a văzut stâlpul căzând în rafală."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că baza stâlpului era corodată. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Stâlpul a cedat la bază.",
+    "skin": "#8d593f",
+    "hair": "#5b3528",
+    "jacket": "#4e4b68",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Covrigul plutitor",
+    "name": "Anca",
+    "role": "",
+    "charge": "A aruncat colacul de salvare?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că valurile au trecut peste parapet.",
+      "A fost depusă ca probă: suportul a cedat fără să rămână urme de degete.",
+      "Salvamarul a văzut valul ridicând colacul."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că valurile au trecut peste parapet. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Colacul a fost smuls de val.",
+    "skin": "#ba825c",
+    "hair": "#243336",
+    "jacket": "#4e4b68",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Tobogan pentru chitanțe",
+    "name": "Mina",
+    "role": "",
+    "charge": "A ascuns chitanțele de la recepție?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că tava de hârtie a fost montată înclinată.",
+      "A fost depusă ca probă: chitanțele adunate în spatele dulapului.",
+      "Curățătoarea le-a văzut căzând prin fantă."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că tava de hârtie a fost montată înclinată. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Gravitația a făcut curat în tavă.",
+    "skin": "#ba825c",
+    "hair": "#243336",
+    "jacket": "#777049",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Statui cu fulare",
+    "name": "Eva Feston",
+    "role": "croitor",
+    "charge": "A legat fulare pe statuile din piață?",
+    "statement": "„Niciunul nu e croit de mine.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că primăria aprobase o campanie textilă anonimă.",
+      "Proba depusă la dosar: etichete cu seria lotului din comanda primăriei.",
+      "Coordonatoarea a montat fularele cu voluntarii ei."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„M-am grăbit și am uitat să îmi scot metrul.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Fularul fiecărei statui făcea parte din campanie.",
+    "skin": "#ba825c",
+    "hair": "#252122",
+    "jacket": "#806348",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Gogoșile la metru",
+    "name": "Cami",
+    "role": "",
+    "charge": "A schimbat etalonul concursului?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că a împrumutat etalonul înainte de jurizare.",
+      "A fost depusă ca probă: marginea modificată cu adezivul din trusa ei.",
+      "Cofetarul a văzut-o lipind prelungirea."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că a împrumutat etalonul înainte de jurizare. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Ca să treacă drept cea mai mare, gogoșile ei aveau nevoie de un etalon trucat.",
+    "skin": "#edbc99",
+    "hair": "#5b3528",
+    "jacket": "#4e4b68",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Maratonul de trei metri",
+    "name": "Cezara",
+    "role": "",
+    "charge": "A scurtat traseul cursei?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că organizatorul a activat ruta scurtă de siguranță.",
+      "A fost depusă ca probă: mesajul oficial trimis înainte de start.",
+      "Comisarul traseului a mutat balizele."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că organizatorul a activat ruta scurtă de siguranță. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Porțiunea lungă fusese inundată.",
+    "skin": "#ba825c",
+    "hair": "#252122",
+    "jacket": "#495e50",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Autograful pe monument",
+    "name": "Ines",
+    "role": "",
+    "charge": "A deteriorat placa de marmură?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Raportul tehnic precizează că Ines a împrumutat burghiul cu vârf de diamant.",
+      "În dosar s-a depus: literele tăiate după șablonul ei.",
+      "Un turist a filmat-o gravând placa."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Ines a împrumutat burghiul cu vârf de diamant. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Voia să-și treacă numele lângă al sculptorului.",
+    "skin": "#edbc99",
+    "hair": "#252122",
+    "jacket": "#703744",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Ghiveciul cu pasager",
+    "name": "Dan",
+    "role": "",
+    "charge": "A mutat ghiveciul de la intrare?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "La verificarea traseului s-a stabilit că platforma fusese preluată de echipa de curățenie.",
+      "Echipa a documentat: ordinul de eliberare a intrării pentru accesibilitate.",
+      "Șefa echipei confirmă că l-a mutat cu doi colegi."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că platforma fusese preluată de echipa de curățenie. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Ghiveciul bloca rampa și fusese mutat oficial.",
+    "skin": "#8d593f",
+    "hair": "#243336",
+    "jacket": "#806348",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Tenorul de ceară",
+    "name": "Dela",
+    "role": "",
+    "charge": "A deteriorat statuia tenorului?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Raportul tehnic precizează că un proiector a rămas pornit toată noaptea.",
+      "În dosar s-a depus: harta deformării orientată către proiector.",
+      "Electricianul confirmă că Dela a plecat înaintea probei de lumini."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că un proiector a rămas pornit toată noaptea. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Ceara s-a înmuiat sub lumina fierbinte.",
+    "skin": "#8d593f",
+    "hair": "#252122",
+    "jacket": "#85614b",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Șah cu trei regi",
+    "name": "Ionuț",
+    "role": "",
+    "charge": "A alterat setul de șah al turneului?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că Ionuț a ridicat cutia înainte de împerechere.",
+      "A fost depusă ca probă: doi regi suplimentari vopsiți și marcați la atelierul lui.",
+      "Arbitrul l-a văzut schimbând piesele înainte de start."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Ionuț a ridicat cutia înainte de împerechere. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Spera să oblige organizatorii să îi amâne partida.",
+    "skin": "#e3aa82",
+    "hair": "#252122",
+    "jacket": "#777049",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Valoarea unei gogoși",
+    "name": "Ana",
+    "role": "",
+    "charge": "A schimbat bonurile de tombola școlii?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Fișa de lucru arată că imprimanta repetase ultima pagină după blocaj.",
+      "Expertiza a identificat: bonurile duplicate cu aceeași urmă de toner.",
+      "Profesoara a văzut imprimanta reluând seria."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că imprimanta repetase ultima pagină după blocaj. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Blocajul a produs duplicatele.",
+    "skin": "#a67155",
+    "hair": "#a26942",
+    "jacket": "#85614b",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Calul din hol",
+    "name": "Bianca Pinten",
+    "role": "decorator",
+    "charge": "A mutat calul de lemn în lift?",
+    "statement": "„Calul era în hol când am plecat.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că liftul a fost rezervat pentru echipa de recuzită.",
+      "Proba depusă la dosar: ordinul de mutare semnat de șefa de scenă.",
+      "Șefa de scenă confirmă că echipa ei a mutat calul."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Am prenălțat o ramă cu rumeguș în ea.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Calul fusese mutat pentru repetiția de seară.",
+    "skin": "#a67155",
+    "hair": "#a26942",
+    "jacket": "#703744",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Pălăria cu motor",
+    "name": "Nelu",
+    "role": "",
+    "charge": "A stricat mecanismul pălăriei de carnaval?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că bateria livrată nu figura ca fiind încărcată.",
+      "A fost depusă ca probă: testul cu o baterie nouă, care pornește mecanismul.",
+      "Costumiera confirmă că Nelu nu a deschis compartimentul."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că bateria livrată nu figura ca fiind încărcată. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Bateria era descărcată.",
+    "skin": "#a67155",
+    "hair": "#243336",
+    "jacket": "#85614b",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Preț de unicorn",
+    "name": "Silviu",
+    "role": "",
+    "charge": "A schimbat eticheta calului de porțelan?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Fișa de lucru arată că Silviu era singurul utilizator înregistrat la casa 2.",
+      "Expertiza a identificat: printul „unicorn rar”, salvat în contul lui.",
+      "Vânzătoarea l-a văzut lipind eticheta."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Silviu era singurul utilizator înregistrat la casa 2. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "A încercat să cumpere exponatul pe o sumă simbolică.",
+    "skin": "#e3aa82",
+    "hair": "#5b3528",
+    "jacket": "#85614b",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Racheta din pivniță",
+    "name": "Dalia",
+    "role": "",
+    "charge": "A înlocuit macheta rachetei?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că a rezervat cheia pivniței sub numele ei.",
+      "A fost depusă ca probă: originalul în cutia de sub patul ei.",
+      "Un prieten a ajutat-o să aducă imitația din carton."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că a rezervat cheia pivniței sub numele ei. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Voia o piesă pentru decorul propriei petreceri.",
+    "skin": "#e3aa82",
+    "hair": "#493025",
+    "jacket": "#495e50",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Panoul de la colț",
+    "name": "Teo",
+    "role": "",
+    "charge": "A mutat panoul stradal?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "La verificarea traseului s-a stabilit că înregistrarea arată un camion lovind panoul.",
+      "Echipa a documentat: vopseaua camionului de pe stâlp.",
+      "Șoferul confirmă că l-a lovit la mers înapoi."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că înregistrarea arată un camion lovind panoul. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Panoul a fost împins de camion.",
+    "skin": "#ba825c",
+    "hair": "#252122",
+    "jacket": "#426478",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Semaforul ajunului",
+    "name": "Lari",
+    "role": "",
+    "charge": "A blocat semaforul demonstrativ pe verde?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că modulul de la stand a fost accesat cu codul lui.",
+      "A fost depusă ca probă: comanda de blocare din jurnal și codul lui personal.",
+      "Coordonatorul l-a văzut testând secvența verde."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că modulul de la stand a fost accesat cu codul lui. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Voia o undă verde permanentă pentru mașinuța lui.",
+    "skin": "#dba16f",
+    "hair": "#a26942",
+    "jacket": "#777049",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Căruț fără toartă",
+    "name": "Ruxi",
+    "role": "",
+    "charge": "A deteriorat căruciorul pentru cărți?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Raportul tehnic precizează că șuruburile erau ruginite înainte de transport.",
+      "În dosar s-a depus: ruptura veche sub stratul de vopsea.",
+      "Bibliotecara a semnalat piesa slăbită cu o săptămână înainte."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că șuruburile erau ruginite înainte de transport. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Toarta a cedat din cauza ruginii.",
+    "skin": "#8d593f",
+    "hair": "#a26942",
+    "jacket": "#495e50",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Țestoasa cu legitimație",
+    "name": "Dinu Solz",
+    "role": "fotograf",
+    "charge": "A falsificat permisul de acces la târg?",
+    "statement": "„Aparatul recunoaște fețe, nu permise.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că scanerul a detectat două permise cu același cod.",
+      "Proba depusă la dosar: proiectul de editare în care Dinu a pus fotografia sa peste original.",
+      "Asistenta l-a văzut testând copia la intrare."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Am reglat imprimanta și m-am murdărit.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Și-a făcut permis dintr-un exemplar destinat mascotei târgului.",
+    "skin": "#edbc99",
+    "hair": "#243336",
+    "jacket": "#703744",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Ușa care salută",
+    "name": "Robert",
+    "role": "",
+    "charge": "A dezactivat ușa automată?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că cartela lui a deschis tabloul de comandă.",
+      "A fost depusă ca probă: modulul înlocuit și cel original în trusa lui.",
+      "Electriciana l-a văzut luând modulul original."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că cartela lui a deschis tabloul de comandă. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "A instalat un difuzor care spunea bună ziua.",
+    "skin": "#edbc99",
+    "hair": "#a26942",
+    "jacket": "#426478",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Țurțurele de argint",
+    "name": "Mina",
+    "role": "",
+    "charge": "A luat decorațiunea serii de gală?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Din registru reiese că lista mutărilor includea reparația cârligului.",
+      "La inventar s-a găsit: decorațiunea pe bancul sudorului.",
+      "Organizatorul i-a dus-o sudorului personal."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că lista mutărilor includea reparația cârligului. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Cârligul se desprinsese la montaj.",
+    "skin": "#ba825c",
+    "hair": "#493025",
+    "jacket": "#85614b",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Acordeon de baie",
+    "name": "Nicu",
+    "role": "",
+    "charge": "A deteriorat acordeonul clubului?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Raportul tehnic precizează că apa a intrat în instrument după ultima repetiție.",
+      "În dosar s-a depus: clipul lui Nicu cântând cu acordeonul în cadă.",
+      "Vecinul i-a împrumutat cada de decor."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că apa a intrat în instrument după ultima repetiție. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "A încercat să filmeze un videoclip subacvatic.",
+    "skin": "#dba16f",
+    "hair": "#a26942",
+    "jacket": "#4e4b68",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Pixul cu rezervă",
+    "name": "Doruț",
+    "role": "",
+    "charge": "A vărsat cerneală peste registru?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că capacul călimării era crăpat de la transport.",
+      "A fost depusă ca probă: urma veche a fisurii și fotografia de livrare.",
+      "Secretara a găsit călimara scursă înainte de deschidere."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că capacul călimării era crăpat de la transport. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Cerneala s-a scurs prin capac.",
+    "skin": "#a67155",
+    "hair": "#5b3528",
+    "jacket": "#495e50",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Diploma de buzunar",
+    "name": "Dora",
+    "role": "",
+    "charge": "A luat diploma primului dirijor?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Din registru reiese că ambalajul fusese livrat lângă sala greșită.",
+      "La inventar s-a găsit: diploma în spatele panoului din sala vecină.",
+      "Curierul a confirmat confuzia de săli."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că ambalajul fusese livrat lângă sala greșită. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Diploma căzuse din carton înainte să ajungă Dora.",
+    "skin": "#8d593f",
+    "hair": "#252122",
+    "jacket": "#703744",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Vaporul din rond",
+    "name": "Cora Busolă",
+    "role": "peisagist",
+    "charge": "A adus o barcă în rondul cu flori?",
+    "statement": "„Eu am venit doar să ud panseluțele.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că obiectele pentru paradă erau asigurate pe remorci.",
+      "Proba depusă la dosar: bara remorcii a cedat, iar traseul urmelor pornește de la ea.",
+      "Șoferul a văzut barca alunecând direct în rond."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Am rămas fără cizme uscate.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Barca era recuzită de paradă și s-a desprins în curbă.",
+    "skin": "#8d593f",
+    "hair": "#5b3528",
+    "jacket": "#495e50",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Perna amiralului",
+    "name": "Vera",
+    "role": "",
+    "charge": "A luat perna de catifea de pe corabia-muzeu?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Din registru reiese că o trapă fusese lăsată deschisă.",
+      "La inventar s-a găsit: perna agățată sub podea.",
+      "Ghidul a văzut curentul ridicând perna."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că o trapă fusese lăsată deschisă. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Curentul a dus-o prin trapă.",
+    "skin": "#8d593f",
+    "hair": "#a26942",
+    "jacket": "#426478",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Umbrela cu roți",
+    "name": "Paul Spiță",
+    "role": "curier",
+    "charge": "A furat umbrela primăriei?",
+    "statement": "„A plecat singură la plimbare pe rampă.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că frâna suportului mobil fusese scoasă pentru reparație.",
+      "Proba depusă la dosar: umbrela cu suport cu tot în rigola de la baza rampei.",
+      "Mecanicul a văzut suportul rulând fără să fie atins."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Am stat în ploaie după ea.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "O rafală a împins suportul pe rampă.",
+    "skin": "#a67155",
+    "hair": "#252122",
+    "jacket": "#495e50",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Vioara de la mezanin",
+    "name": "Victor Arcuș",
+    "role": "muzician",
+    "charge": "A înlocuit vioara expoziției cu una de carton?",
+    "statement": "„Nu aș face asta. Cartonul are o acustică jignitoare.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că accesul lui la vitrină apare înainte de schimb.",
+      "Proba depusă la dosar: vioara originală cu seria intactă în husa lui încuiată.",
+      "Restauratoarea l-a văzut lipind corzile de carton."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Tocmai am modelat un ambalaj.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "A luat vioara ca să imprime prima piesă din albumul său.",
+    "skin": "#dba16f",
+    "hair": "#243336",
+    "jacket": "#806348",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Bibeloul în pantof",
+    "name": "Tavi",
+    "role": "",
+    "charge": "A luat bibeloul concursului?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că controlul de la ieșire a semnalat metal în pantof.",
+      "A fost depusă ca probă: bibeloul introdus sub branț.",
+      "Garderobiera l-a văzut băgând bibeloul în pantof."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că controlul de la ieșire a semnalat metal în pantof. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Voia să-l ofere drept premiu la propria tombolă.",
+    "skin": "#e3aa82",
+    "hair": "#5b3528",
+    "jacket": "#426478",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Orga care sforăie",
+    "name": "Vivi",
+    "role": "",
+    "charge": "A ascuns un difuzor în orgă?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că înregistrarea zgomotului coincide cu pornirea compresorului.",
+      "A fost depusă ca probă: furtunul desprins care vibrează la presiune.",
+      "Organistul a refăcut sunetul fără difuzor."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că înregistrarea zgomotului coincide cu pornirea compresorului. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Furtunul desprins vibra.",
+    "skin": "#a67155",
+    "hair": "#493025",
+    "jacket": "#4e4b68",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Supă la fântână",
+    "name": "Mara Polonic",
+    "role": "bucătar",
+    "charge": "A turnat supă în fântâna arteziană?",
+    "statement": "„Supa mea n-a ieșit din bucătărie.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că fântâna avea programată o probă cu colorant galben.",
+      "Proba depusă la dosar: analiza a găsit colorant tehnic, fără urme de legume.",
+      "Tehnicianul a turnat personal colorantul din flaconul marcat."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Am spălat frigiderul cu ușa deschisă.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Culoarea venea de la proba instalației.",
+    "skin": "#8d593f",
+    "hair": "#493025",
+    "jacket": "#4e4b68",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Clopotul fără limbă",
+    "name": "Toni Dangăt",
+    "role": "ghid",
+    "charge": "A scos limba clopotului muzeului?",
+    "statement": "„Am stat în turn, dar n-am desfăcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că reparația din ajun fusese trecută în registru.",
+      "Proba depusă la dosar: limba clopotului etichetată pe bancul restauratorului.",
+      "Restauratorul a semnat predarea piesei înainte de turul lui Toni."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Am urcat patruzeci de trepte.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Piesa fusese demontată regulamentar.",
+    "skin": "#ba825c",
+    "hair": "#5b3528",
+    "jacket": "#777049",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Pantoful marelui bal",
+    "name": "Cezar",
+    "role": "",
+    "charge": "A luat pantoful gigant din vitrină?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Din registru reiese că alarma vitrinei a fost oprită cu codul lui.",
+      "La inventar s-a găsit: pantoful în atelier, plin de monede.",
+      "Ucenica l-a văzut golind pușculița în el."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că alarma vitrinei a fost oprită cu codul lui. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Îl transformase în pușculiță.",
+    "skin": "#dba16f",
+    "hair": "#a26942",
+    "jacket": "#495e50",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Trompeta din conductă",
+    "name": "Micu",
+    "role": "",
+    "charge": "A blocat gura de ventilație?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că a lucrat singur în încăpere după program.",
+      "A fost depusă ca probă: o trompetă recuperată din conductă, cu numele său gravat.",
+      "Instalatoarea l-a văzut împingând instrumentul în grilă."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că a lucrat singur în încăpere după program. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Voia să audă curentul cântând.",
+    "skin": "#e3aa82",
+    "hair": "#5b3528",
+    "jacket": "#806348",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Steagul cu cinci găuri",
+    "name": "Iancu",
+    "role": "",
+    "charge": "A deteriorat steagul breslei?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Raportul tehnic precizează că găurile coincid cu distanța dintre acele lui Iancu.",
+      "În dosar s-a depus: tiparul cu cinci poziții decupate.",
+      "Croitoarea l-a văzut fixând steagul sub tipar."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că găurile coincid cu distanța dintre acele lui Iancu. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "L-a folosit ca material pentru o mască.",
+    "skin": "#e3aa82",
+    "hair": "#493025",
+    "jacket": "#426478",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Factura pentru aer",
+    "name": "Petru",
+    "role": "",
+    "charge": "A schimbat factura standului?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Fișa de lucru arată că Petru a trimis o copie nouă după emitere.",
+      "Expertiza a identificat: rândul suplimentar „cost respirat”, în documentul său.",
+      "Clienta a păstrat ambele exemplare."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Petru a trimis o copie nouă după emitere. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "A adăugat o taxă imaginară pentru aerul condiționat.",
+    "skin": "#dba16f",
+    "hair": "#243336",
+    "jacket": "#426478",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Raftul în mijlocul străzii",
+    "name": "Cati",
+    "role": "",
+    "charge": "A mutat raftul comunal?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "La verificarea traseului s-a stabilit că Cati a împrumutat căruciorul la ora blocajului.",
+      "Echipa a documentat: urma roții ciobite care duce de la atelierul ei.",
+      "Poștașul a văzut-o împingând raftul."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Cati a împrumutat căruciorul la ora blocajului. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Vroia să-și rezerve locul de parcare.",
+    "skin": "#edbc99",
+    "hair": "#493025",
+    "jacket": "#4e4b68",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Biscuitul cu alarmă",
+    "name": "Sami",
+    "role": "",
+    "charge": "A pus alarma în cutia de biscuiți?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că cutia a ieșit direct din depozitul de recuzită.",
+      "A fost depusă ca probă: alarma fixată sub capac din fabricație.",
+      "Regizorul o comandase pentru o farsă scenică."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că cutia a ieșit direct din depozitul de recuzită. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Cutia era recuzită comandată special.",
+    "skin": "#8d593f",
+    "hair": "#493025",
+    "jacket": "#703744",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Miere pe afiș",
+    "name": "Lili Fagure",
+    "role": "apicultor",
+    "charge": "A uns afișul festivalului cu miere?",
+    "statement": "„Borcanul a rămas închis toată ziua.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că adezivul afișului fusese schimbat dimineața.",
+      "Proba depusă la dosar: lipiciul din pată coincide cu adezivul furnizorului.",
+      "Afișorul confirmă că a pus dublu adeziv pe margini."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„M-am sprijinit de panoul proaspăt lipit.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Pata a venit de la adezivul scurs din spatele hârtiei.",
+    "skin": "#8d593f",
+    "hair": "#243336",
+    "jacket": "#85614b",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Pianul cu roșii",
+    "name": "Iulian",
+    "role": "",
+    "charge": "A umplut pianul de roșii?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că a dus trei lăzi la instrument după probă.",
+      "A fost depusă ca probă: etichete cu parcela lui printre roșii.",
+      "Îngrijitorul l-a surprins deschizând capacul și turnând."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că a dus trei lăzi la instrument după probă. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Credea că pianul ține roșiile la temperatura ideală.",
+    "skin": "#edbc99",
+    "hair": "#493025",
+    "jacket": "#777049",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Șoarecele din pânză",
+    "name": "Dana",
+    "role": "",
+    "charge": "A deteriorat cortina de la teatru?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Raportul tehnic precizează că firul de la margine prezintă urme de incisivi.",
+      "În dosar s-a depus: imaginea camerei cu rozătorul pe cortină.",
+      "Paznicul a văzut rozătorul spre zori."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că firul de la margine prezintă urme de incisivi. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Un șoarece a ros tivul.",
+    "skin": "#ba825c",
+    "hair": "#493025",
+    "jacket": "#806348",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Bilet pentru papagal",
+    "name": "Iris Tril",
+    "role": "agent de bilete",
+    "charge": "A tipărit bilete false?",
+    "statement": "„Papagalul meu a stat pe imprimantă, întrebați-l pe el.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că contul ei a creat șapte serii neautorizate.",
+      "Proba depusă la dosar: fișierul salvat de ea cu toate cele șapte numere.",
+      "Colega a văzut-o tăind biletele după închidere."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„M-a ciupit papagalul când am pus rola.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "A vândut bilete pentru un loc din sală rezervat unui stâlp.",
+    "skin": "#edbc99",
+    "hair": "#a26942",
+    "jacket": "#85614b",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Frunza de aur",
+    "name": "Lia",
+    "role": "",
+    "charge": "A desprins frunza decorativă de pe statuie?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că camera o arată singură lângă soclu cu o spatulă.",
+      "A fost depusă ca probă: frunza în dosarul personal, lipită pe o scrisoare.",
+      "Un ghid a văzut-o ascunzând spatula."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că camera o arată singură lângă soclu cu o spatulă. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "O voia ca sigiliu pentru o invitație.",
+    "skin": "#edbc99",
+    "hair": "#252122",
+    "jacket": "#85614b",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Magnetul de la intrare",
+    "name": "Sebi",
+    "role": "",
+    "charge": "A furat insignele participanților?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că cutia a fost pusă lângă electromagnet la mutare.",
+      "A fost depusă ca probă: insignele recuperate lipite pe carcasa utilajului.",
+      "Magazionera a văzut cum au sărit din cutie."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că cutia a fost pusă lângă electromagnet la mutare. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Utilajul le-a atras când a fost pornit.",
+    "skin": "#8d593f",
+    "hair": "#252122",
+    "jacket": "#806348",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Diploma de abur",
+    "name": "Sorin Infuzie",
+    "role": "ceainicier",
+    "charge": "A schimbat diploma câștigătorului?",
+    "statement": "„Nu știam nici cine a câștigat.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că a descărcat modelul de diplomă după afișarea rezultatelor.",
+      "Proba depusă la dosar: fișierul cu numele lui și marcaje egale cu ale diplomei false.",
+      "Secretara l-a văzut strecurând noua diplomă în ramă."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„E ceai uscat de la degustare.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "A vrut o poză cu „Locul I” pentru peretele salonului.",
+    "skin": "#edbc99",
+    "hair": "#493025",
+    "jacket": "#495e50",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Concert pentru perete",
+    "name": "Marin",
+    "role": "",
+    "charge": "A schimbat lista invitaților la concert?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Fișa de lucru arată că Marin a deschis fișierul cu cinci minute înainte de tipar.",
+      "Expertiza a identificat: douăzeci de nume ale rudelor lui în istoricul editărilor.",
+      "Impresara a văzut exportul făcut de el."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Marin a deschis fișierul cu cinci minute înainte de tipar. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Își umpluse sala cu rude ca să asigure aplauzele.",
+    "skin": "#e3aa82",
+    "hair": "#252122",
+    "jacket": "#495e50",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Cupa în frigider",
+    "name": "Mihai Brumă",
+    "role": "înghețatar",
+    "charge": "A luat cupa campionatului?",
+    "statement": "„Cupa mea are mereu două arome, niciodată toarte.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că lada lui a ieșit din sală la pauza de premiere.",
+      "Proba depusă la dosar: cupa originală în compartimentul sigilat al lăzii lui.",
+      "Fotografa l-a surprins coborând cupa în ladă."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„De la laptele praf.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Voia să vândă înghețată direct din trofeu.",
+    "skin": "#e3aa82",
+    "hair": "#a26942",
+    "jacket": "#777049",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Ficus în cabină",
+    "name": "Edi",
+    "role": "",
+    "charge": "A mutat ficusul din recepție?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "La verificarea traseului s-a stabilit că o cartelă a lui Edi a deschis liftul de marfă.",
+      "Echipa a documentat: frunzele căzute până la biroul lui.",
+      "Paznicul a văzut ficusul în lift, lângă Edi."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că o cartelă a lui Edi a deschis liftul de marfă. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Îl voia drept fundal la ședințe.",
+    "skin": "#e3aa82",
+    "hair": "#a26942",
+    "jacket": "#703744",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Fereastra de hârtie",
+    "name": "Ovidiu",
+    "role": "",
+    "charge": "A luat vitraliul?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că cheia de la panoul geamului a fost ridicată de el.",
+      "A fost depusă ca probă: vitraliul găsit sub bancul lui de lucru.",
+      "Colegul l-a văzut montând o înlocuire din hârtie."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că cheia de la panoul geamului a fost ridicată de el. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Îl voia pentru fundalul unui spectacol de umbre.",
+    "skin": "#dba16f",
+    "hair": "#5b3528",
+    "jacket": "#703744",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Medalia din ceai",
+    "name": "Nora",
+    "role": "",
+    "charge": "A luat medalia clubului de șah?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Din registru reiese că cutia medaliei fusese întoarsă la curățenie.",
+      "La inventar s-a găsit: medalia în filtrul de sub masă.",
+      "Arbitrul a auzit căderea înainte să intre Nora."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că cutia medaliei fusese întoarsă la curățenie. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Medalia rostogolită a căzut prin grilă.",
+    "skin": "#a67155",
+    "hair": "#5b3528",
+    "jacket": "#806348",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Lecția de mers în cerc",
+    "name": "Laura",
+    "role": "",
+    "charge": "A schimbat traseul turului ghidat?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Fișa de lucru arată că aplicația de hărți a ales automat ruta ocolitoare.",
+      "Expertiza a identificat: avizul de închidere a aleii principale.",
+      "Paznicul a montat gardul înainte să înceapă turul."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că aplicația de hărți a ales automat ruta ocolitoare. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Șantierul a obligat grupul să ocolească.",
+    "skin": "#8d593f",
+    "hair": "#493025",
+    "jacket": "#777049",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Clopoțeii din colivie",
+    "name": "Emi",
+    "role": "",
+    "charge": "A mutat clopoțeii orchestrei?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că a deschis dulapul cu recuzită înainte de reluare.",
+      "A fost depusă ca probă: clopoțeii prinși de colivia lui.",
+      "Percuționista l-a văzut legându-i de bare."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că a deschis dulapul cu recuzită înainte de reluare. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Voia să-și învețe canarul să țină ritmul.",
+    "skin": "#dba16f",
+    "hair": "#252122",
+    "jacket": "#426478",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Ușa de pe perete",
+    "name": "Alin",
+    "role": "",
+    "charge": "A scos clanța sălii?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că clanța nouă fusese comandată de paznic.",
+      "A fost depusă ca probă: bonul de predare a piesei vechi la magazie.",
+      "Paznicul a demontat-o în timpul inspecției."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că clanța nouă fusese comandată de paznic. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Clanța veche se blocase.",
+    "skin": "#8d593f",
+    "hair": "#5b3528",
+    "jacket": "#777049",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Setul de tobe ambulant",
+    "name": "Cipri",
+    "role": "",
+    "charge": "A mutat setul de tobe al fanfarei?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "La verificarea traseului s-a stabilit că Cipri a rezervat liftul mare înaintea concertului.",
+      "Echipa a documentat: căruciorul lui, cu timbrul fanfarei prins în roată.",
+      "Trombonistul l-a văzut încărcând tobele."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Cipri a rezervat liftul mare înaintea concertului. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Le mutase pentru aniversarea unchiului.",
+    "skin": "#dba16f",
+    "hair": "#252122",
+    "jacket": "#806348",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Mopul de gală",
+    "name": "Romică Șters",
+    "role": "îngrijitor",
+    "charge": "A vopsit covorul recepției albastru?",
+    "statement": "„Mopul meu prinde doar praf, nu culoare.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că o conductă de lângă sală a pierdut apă de la instalația de decor.",
+      "Proba depusă la dosar: mostra de pe covor coincide cu lichidul instalației.",
+      "Montatoarea a închis pompa după ce a văzut scurgerea."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Am alunecat în băltoacă.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Culoarea s-a scurs din instalația scenică.",
+    "skin": "#ba825c",
+    "hair": "#a26942",
+    "jacket": "#4e4b68",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Scaunul de la conferință",
+    "name": "Manu",
+    "role": "",
+    "charge": "A scos scaunul de sub pupitru?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că a fost singur în sală înaintea conferinței.",
+      "A fost depusă ca probă: scaunul găsit la standul lui, cu eticheta sălii.",
+      "Un montator l-a văzut cărându-l sub un braț."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că a fost singur în sală înaintea conferinței. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "A improvizat un suport pentru cutia lui de brioșe.",
+    "skin": "#dba16f",
+    "hair": "#493025",
+    "jacket": "#806348",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Calendarul cu două luni iunie",
+    "name": "Nela",
+    "role": "",
+    "charge": "A schimbat calendarul de pe peretele sălii?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Fișa de lucru arată că tipografia a lucrat cu coli prinse dublu.",
+      "Expertiza a identificat: același iunie repetat în tot lotul.",
+      "Operatorul a observat alimentarea defectă."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că tipografia a lucrat cu coli prinse dublu. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "O coală dublă a intrat în procesul de legare.",
+    "skin": "#ba825c",
+    "hair": "#5b3528",
+    "jacket": "#703744",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Frigider pe scenă",
+    "name": "Sia",
+    "role": "",
+    "charge": "A mutat frigiderul din depozit?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "La verificarea traseului s-a stabilit că frigiderul figura în fișa oficială de recuzită.",
+      "Echipa a documentat: avizul regizorului pentru actul doi.",
+      "Recuziterul a instalat frigiderul dimineața."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că frigiderul figura în fișa oficială de recuzită. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Regizorul îl ceruse pentru o scenă.",
+    "skin": "#ba825c",
+    "hair": "#a26942",
+    "jacket": "#777049",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Claxonul din dulap",
+    "name": "Mati",
+    "role": "",
+    "charge": "A instalat o alarmă la dulap?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că claxonul provenea din avertizorul deja montat lângă el.",
+      "A fost depusă ca probă: scheletul metalic conduce vibrația dintre camere.",
+      "Paznicul a declanșat avertizorul din camera vecină."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că claxonul provenea din avertizorul deja montat lângă el. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Dulapul amplifica sunetul instalației existente.",
+    "skin": "#ba825c",
+    "hair": "#5b3528",
+    "jacket": "#806348",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Sirena de la șase",
+    "name": "Nicu Decibel",
+    "role": "portar",
+    "charge": "A pornit alarma gării?",
+    "statement": "„Eu ștergeam geamurile când a început concertul.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că cheia lui era încă sigilată în plic.",
+      "Proba depusă la dosar: un releu ars de la scurgerea unui burlan.",
+      "Electriciana confirmă că butonul portarului era deconectat."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Mi-a rămas ghips de la geamuri.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Apa din burlan a scurtcircuitat releul.",
+    "skin": "#ba825c",
+    "hair": "#243336",
+    "jacket": "#426478",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Lanterna de prânz",
+    "name": "Clara",
+    "role": "",
+    "charge": "A ținut luminile aprinse peste program?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că temporizatorul fusese reglat la ora greșită.",
+      "A fost depusă ca probă: citirea impulsurilor automate din panou.",
+      "Electricianul confirmă lipsa vreunei comenzi manuale."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că temporizatorul fusese reglat la ora greșită. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Temporizatorul rămăsese la ora de iarnă.",
+    "skin": "#a67155",
+    "hair": "#a26942",
+    "jacket": "#806348",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Diploma pentru cactus",
+    "name": "Oli",
+    "role": "",
+    "charge": "A înscris un candidat fictiv?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că înscrierea a venit din contul ei.",
+      "A fost depusă ca probă: datele inventate și poza ghiveciului pe formularul ei.",
+      "Secretarul a văzut-o completând fișa."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că înscrierea a venit din contul ei. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "A înscris cactusul ca să ocupe ultimul loc disponibil.",
+    "skin": "#e3aa82",
+    "hair": "#a26942",
+    "jacket": "#85614b",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Cârtița de catifea",
+    "name": "Ina",
+    "role": "",
+    "charge": "A murdărit costumul personajului?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că costumul a căzut pe podea după ruperea cuiului.",
+      "A fost depusă ca probă: cuiul și praful identic sub cuier.",
+      "Cusătoreasa l-a găsit jos înainte să ajungă Ina."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că costumul a căzut pe podea după ruperea cuiului. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Costumul a strâns praf după cădere.",
+    "skin": "#ba825c",
+    "hair": "#493025",
+    "jacket": "#426478",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Sticla care a cântat",
+    "name": "Vlad",
+    "role": "",
+    "charge": "A deteriorat geamul din sala de cor?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Raportul tehnic precizează că rama a fost montată sub tensiune.",
+      "În dosar s-a depus: fisura care pornește de la șurubul montat greșit.",
+      "Montatoarea a auzit pocnetul înainte de repetiție."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că rama a fost montată sub tensiune. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Presiunea ramei a fisurat geamul.",
+    "skin": "#a67155",
+    "hair": "#5b3528",
+    "jacket": "#426478",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Cupa cu mustață",
+    "name": "Sanda",
+    "role": "",
+    "charge": "A luat cupa brigăzii de dans?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Din registru reiese că Sanda a cerut o cheie de rezervă.",
+      "La inventar s-a găsit: cupa cu mustață desenată în geanta ei.",
+      "Machioza a văzut-o desenând mustața pe cupă."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Sanda a cerut o cheie de rezervă. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Sanda a luat cupa pentru o scenetă.",
+    "skin": "#edbc99",
+    "hair": "#5b3528",
+    "jacket": "#426478",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Oferta pentru o umbră",
+    "name": "Puiu",
+    "role": "",
+    "charge": "A falsificat oferta de închiriere?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că documentul a fost exportat de pe calculatorul său.",
+      "A fost depusă ca probă: semnătura copiată dintr-o cerere de concediu.",
+      "Secretara a recunoscut tăietura din jurul semnăturii."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că documentul a fost exportat de pe calculatorul său. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Încasa avans pentru un stand care nu exista.",
+    "skin": "#edbc99",
+    "hair": "#a26942",
+    "jacket": "#495e50",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Coșul cu fanfară",
+    "name": "Bebe",
+    "role": "",
+    "charge": "A luat coșul de recuzită?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Din registru reiese că Bebe a scos duba din curte imediat după repetiție.",
+      "La inventar s-a găsit: coșul în portbagaj, cu insigna trupei intactă.",
+      "Trompetista l-a văzut încărcându-l."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Bebe a scos duba din curte imediat după repetiție. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Îl voia pentru picnic.",
+    "skin": "#e3aa82",
+    "hair": "#243336",
+    "jacket": "#4e4b68",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Plăcinta numerică",
+    "name": "Radu Zecimal",
+    "role": "contabil",
+    "charge": "A șters scorurile concursului de plăcinte?",
+    "statement": "„Calculatorul și-a pierdut entuziasmul pentru desert.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că ștergerea a fost confirmată de pe stația lui cu parola sa.",
+      "Proba depusă la dosar: filmarea ecranului în care confirmă ștergerea de două ori.",
+      "Colegul a auzit cum a cerut parola de administrator pentru clasament."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„De la zahărul pudră din bufet.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "A vrut să scape de penultimul loc al plăcintei sale.",
+    "skin": "#e3aa82",
+    "hair": "#252122",
+    "jacket": "#426478",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Orarul liliecilor",
+    "name": "Alma",
+    "role": "",
+    "charge": "A schimbat orarul planetariului?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Fișa de lucru arată că serverul a revenit la o copie veche după pană.",
+      "Expertiza a identificat: aceeași dată greșită în arhiva automată.",
+      "Tehnicianul a relansat serverul fără s-o cheme pe Alma."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că serverul a revenit la o copie veche după pană. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "O copie veche a suprascris orarul.",
+    "skin": "#ba825c",
+    "hair": "#243336",
+    "jacket": "#495e50",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Becul de cristal",
+    "name": "Ada",
+    "role": "",
+    "charge": "A montat un bec fals la expoziție?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că fabrica a schimbat materialul în tot lotul.",
+      "A fost depusă ca probă: certificatul de lot indică policarbonat.",
+      "Furnizorul confirmă că a trimis varianta economică."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că fabrica a schimbat materialul în tot lotul. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Becul venea din fabricație cu aspect de cristal.",
+    "skin": "#a67155",
+    "hair": "#252122",
+    "jacket": "#703744",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Caisă contra prună",
+    "name": "Doru",
+    "role": "",
+    "charge": "A schimbat etichetele borcanelor de gem?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Fișa de lucru arată că inventarul indică serii imprimate acasă.",
+      "Expertiza a identificat: etichetele vechi sub tava lui de lucru.",
+      "Vecina l-a văzut dezlipind etichetele originale."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că inventarul indică serii imprimate acasă. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "A vândut gem de prune drept gem rar de caise.",
+    "skin": "#edbc99",
+    "hair": "#a26942",
+    "jacket": "#806348",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Trenul de turtă dulce",
+    "name": "Dodo",
+    "role": "",
+    "charge": "A luat locomotiva din machetă?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că cutia lui a ieșit fără să treacă la control.",
+      "A fost depusă ca probă: locomotiva cu seria expoziției în cutia lui.",
+      "Modelista l-a văzut tăind legătura la șină."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că cutia lui a ieșit fără să treacă la control. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "O voia pentru vitrina cofetăriei.",
+    "skin": "#edbc99",
+    "hair": "#243336",
+    "jacket": "#806348",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Vitrina cu sos",
+    "name": "Olivia",
+    "role": "",
+    "charge": "A pictat vitrina cu ketchup?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că Olivia a deschis depozitul de condimente în pauză.",
+      "A fost depusă ca probă: șablonul ei de desen, pătat cu același sos.",
+      "Colega a prins-o desenând literele."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Olivia a deschis depozitul de condimente în pauză. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Făcea reclamă clandestină cantinei ei.",
+    "skin": "#e3aa82",
+    "hair": "#243336",
+    "jacket": "#703744",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Ploaie la matineu",
+    "name": "Olga",
+    "role": "",
+    "charge": "A schimbat programul teatrului?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Fișa de lucru arată că au fost publicate două afișe aprobate.",
+      "Expertiza a identificat: afișul nou semnat de director.",
+      "Regizoarea confirmă mutarea spectacolului."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că au fost publicate două afișe aprobate. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Matineul se mutase oficial din cauza unei infiltrații.",
+    "skin": "#a67155",
+    "hair": "#252122",
+    "jacket": "#4e4b68",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Pelerina de hârtie",
+    "name": "Lara",
+    "role": "",
+    "charge": "A sfâșiat costumul câștigător?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că lotul de hârtie a fost umezit în timpul livrării.",
+      "A fost depusă ca probă: fibrele rupte exact pe liniile slăbite de apă.",
+      "Curierul confirmă că pachetul fusese prins în ploaie."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că lotul de hârtie a fost umezit în timpul livrării. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Pelerina s-a desfăcut singură când a fost ridicată.",
+    "skin": "#a67155",
+    "hair": "#a26942",
+    "jacket": "#426478",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Leul pe sanie",
+    "name": "Andra",
+    "role": "",
+    "charge": "A mutat leul din papier-mâché?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "La verificarea traseului s-a stabilit că sania decorativă venise cu suportul rupt.",
+      "Echipa a documentat: urma patinei în panta de sub decor.",
+      "Decoratorul a văzut recuzita alunecând singură."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că sania decorativă venise cu suportul rupt. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Suportul rupt a lăsat sania să plece cu leul.",
+    "skin": "#a67155",
+    "hair": "#493025",
+    "jacket": "#495e50",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Storcătorul cu abonament",
+    "name": "Ema",
+    "role": "",
+    "charge": "A modificat codul automatului de suc?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Verificarea arată că configurația a fost schimbată de pe laptopul Emei.",
+      "A fost depusă ca probă: codul de plată care trimite banii în contul ei.",
+      "Un coleg a păstrat captura configurației."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că configurația a fost schimbată de pe laptopul Emei. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Ema a direcționat încasările spre contul ei.",
+    "skin": "#dba16f",
+    "hair": "#243336",
+    "jacket": "#495e50",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Balon pe acoperiș",
+    "name": "Irina Vânt",
+    "role": "chiriaș",
+    "charge": "A tăiat cablul balonului de reclamă?",
+    "statement": "„Am aterizat acolo cu coșul de rufe, nu cu foarfeca.”",
+    "guilty": false,
+    "pages": [
+      "În raport se precizează că rafalele au depășit limita cablului vechi.",
+      "Proba depusă la dosar: capetele cablului au fire sfâșiate, fără secțiune de lamă.",
+      "Administratorul a văzut cablul cedând înainte ca Irina să urce."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Coșul m-a lovit în frunte.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Întrebați-l exact ce a văzut. Detaliul ăsta contează.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Cablul corodat a cedat în rafală.",
+    "skin": "#a67155",
+    "hair": "#493025",
+    "jacket": "#426478",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Macara de mărțișor",
+    "name": "Nata",
+    "role": "",
+    "charge": "A tăiat șnurul decorațiunii?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că șnurul a frecat o margine metalică în timpul ridicării.",
+      "A fost depusă ca probă: firele uzate exact în punctul de frecare.",
+      "Operatorul a văzut șnurul rupându-se la ridicare."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că șnurul a frecat o margine metalică în timpul ridicării. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Marginea ascuțită a uzat șnurul.",
+    "skin": "#8d593f",
+    "hair": "#493025",
+    "jacket": "#85614b",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Tocătorul de stele",
+    "name": "Rita",
+    "role": "",
+    "charge": "A rupt constelația din carton?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că sistemul de prindere era umed sub luminator.",
+      "A fost depusă ca probă: cartonul ros de condens exact la găuri.",
+      "Observatorul a văzut decorațiunea căzând singură."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că sistemul de prindere era umed sub luminator. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Condensul a slăbit cartonul.",
+    "skin": "#8d593f",
+    "hair": "#243336",
+    "jacket": "#426478",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 2
+  },
+  {
+    "title": "Pașaport pentru găină",
+    "name": "Ina",
+    "role": "",
+    "charge": "A falsificat un act?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că formularul face parte dintr-un joc de expoziție.",
+      "A fost depusă ca probă: seria tipărită pentru atelierele de copii.",
+      "Organizatoarea a ștampilat toate formularele de recuzită."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că formularul face parte dintr-un joc de expoziție. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Era un act fictiv pentru o mascotă.",
+    "skin": "#a67155",
+    "hair": "#252122",
+    "jacket": "#777049",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Gongul de plută",
+    "name": "Emil Cioc",
+    "role": "tâmplar",
+    "charge": "A schimbat gongul clubului cu o imitație?",
+    "statement": "„Îl măsurasem doar, ca să fac o ramă.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că a intrat cu un pachet rotund înainte de antrenament.",
+      "Proba depusă la dosar: gongul metalic ascuns într-o ramă din atelierul lui.",
+      "Antrenoarea l-a văzut cărând gongul original înapoi spre atelier."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Praful e de la o ramă veche.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "Îi trebuia un capac foarte lat pentru butoiul cu murături.",
+    "skin": "#dba16f",
+    "hair": "#5b3528",
+    "jacket": "#4e4b68",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Macaronul de protocol",
+    "name": "Ada Glazură",
+    "role": "cofetar",
+    "charge": "A luat macaronul uriaș de la inaugurare?",
+    "statement": "„Am folosit cuptorul doar ca să-mi încălzesc mănușile.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că cutia ei păta tot ce atingea cu colorant mov.",
+      "Proba depusă la dosar: cutia mov prinsă de panglica macaronului.",
+      "Curierul a văzut-o împingând cutia spre liftul de marfă."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Urma era de la un pix.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "L-a dus acasă ca să vadă dacă încape într-o farfurie de pizza.",
+    "skin": "#dba16f",
+    "hair": "#493025",
+    "jacket": "#777049",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Bunica din cutie",
+    "name": "Edi",
+    "role": "",
+    "charge": "A mutat manechinul expoziției?",
+    "statement": "„Se pare că am ajuns suspect înainte să-mi termin cafeaua. Nu am făcut nimic.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că manelistul scenei a semnat pentru o piesă de recuzită.",
+      "A fost depusă ca probă: manechinul în cutia de transport cu număr de inventar.",
+      "Șeful recuzitei a încărcat piesa înainte de sosirea lui Edi."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că manelistul scenei a semnat pentru o piesă de recuzită. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "Manechinul fusese împrumutat unei producții.",
+    "skin": "#8d593f",
+    "hair": "#a26942",
+    "jacket": "#4e4b68",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Supa fără sare",
+    "name": "Fane",
+    "role": "",
+    "charge": "A schimbat meniul cantinei?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "Fișa de lucru arată că Fane a intrat în terminal după închidere.",
+      "Expertiza a identificat: istoricul editării, cu semnătura lui electronică.",
+      "Colega l-a auzit dictând „meniu fără sare” la imprimantă."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Fane a intrat în terminal după închidere. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Voia să vândă pliculețe de sare la intrare.",
+    "skin": "#dba16f",
+    "hair": "#493025",
+    "jacket": "#703744",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Fluierul din borcan",
+    "name": "Miro",
+    "role": "",
+    "charge": "A luat fluierul arbitrului?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Din registru reiese că Miro a returnat un fluier cu altă serie.",
+      "La inventar s-a găsit: originalul într-un borcan din dulapul lui.",
+      "Jucătoarea l-a văzut înlocuind fluierul."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Miro a returnat un fluier cu altă serie. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "S-a răzbunat pentru un cartonaș dat acum trei ani.",
+    "skin": "#edbc99",
+    "hair": "#252122",
+    "jacket": "#777049",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Moneda cu gaură",
+    "name": "Tania",
+    "role": "",
+    "charge": "A luat moneda veche de la muzeu?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Din registru reiese că vitrina a fost deschisă de curierul autorizat.",
+      "La inventar s-a găsit: moneda în cutia numerotată a restauratorului.",
+      "Curierul a predat-o cu semnătură."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că vitrina a fost deschisă de curierul autorizat. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Moneda era la restaurare.",
+    "skin": "#a67155",
+    "hair": "#243336",
+    "jacket": "#777049",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 0
+  },
+  {
+    "title": "Lingura topită",
+    "name": "Zoe",
+    "role": "",
+    "charge": "A deteriorat lingura uriașă de la intrarea cantinei?",
+    "statement": "„E o coincidență că eram în apropiere. La ora aia e plin de lume.”",
+    "guilty": false,
+    "pages": [
+      "Raportul tehnic precizează că metalul fusese deja deformat la livrare.",
+      "În dosar s-a depus: fotografia de recepție cu aceeași deformare.",
+      "Furnizoarea a recunoscut lotul cu defecte."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că metalul fusese deja deformat la livrare. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Deformarea exista din fabricație.",
+    "skin": "#a67155",
+    "hair": "#243336",
+    "jacket": "#703744",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Roșu pe trotinetă",
+    "name": "Adi",
+    "role": "",
+    "charge": "A stropit scuterul primăriei cu vopsea?",
+    "statement": "„Când am ajuns, toată lumea vorbea deja despre asta. Eu habar n-aveam de ce.”",
+    "guilty": false,
+    "pages": [
+      "Verificarea arată că scuterul fusese parcat sub un burlan spart.",
+      "A fost depusă ca probă: mostra roșie provenea din apa cu oxid de fier.",
+      "Vopsitoarea a verificat că găleata lui Adi era încă sigilată."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că scuterul fusese parcat sub un burlan spart. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "Rugina scursă din burlan a pătat vehiculul.",
+    "skin": "#ba825c",
+    "hair": "#a26942",
+    "jacket": "#703744",
+    "mark": "plain",
+    "detail": "Gulerul e curat. Se observă mai ușor privirea din apropiere.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Ceasul întors cu fața la zid",
+    "name": "Costi",
+    "role": "",
+    "charge": "A mutat ceasul din sala de examen?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "La verificarea traseului s-a stabilit că Costi a rămas singur în sală înainte de probă.",
+      "Echipa a documentat: amprenta lui în praful de pe spatele cadranului.",
+      "Supraveghetoarea l-a văzut urcat pe scaun."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Costi a rămas singur în sală înainte de probă. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "A întors ceasul ca să ascundă că intrase târziu.",
+    "skin": "#edbc99",
+    "hair": "#243336",
+    "jacket": "#85614b",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": false,
+    "portrait": 1
+  },
+  {
+    "title": "Roata de ștampilă",
+    "name": "Luca",
+    "role": "",
+    "charge": "A deteriorat roata carului alegoric?",
+    "statement": "„Dacă întrebați în jur, aflați că am fost acolo pentru cu totul altceva.”",
+    "guilty": true,
+    "pages": [
+      "Raportul tehnic precizează că Luca a deschis depozitul cu cheia de gardă.",
+      "În dosar s-a depus: roata cu ștanța clubului și presa lui Luca.",
+      "Colega l-a văzut apăsând presa pe spiță."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Luca a deschis depozitul cu cheia de gardă. Eu vă spun că am fost doar martor.”",
+        "Clipește des."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își ridică sprâncenele."
+      ]
+    ],
+    "truth": "A încercat să imprime sigla clubului pe lemn.",
+    "skin": "#edbc99",
+    "hair": "#5b3528",
+    "jacket": "#495e50",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": true,
+    "portrait": 1
+  },
+  {
+    "title": "Banca plutitoare",
+    "name": "Ica",
+    "role": "",
+    "charge": "A mutat banca de pe mal?",
+    "statement": "„Nu știu cum s-a ajuns aici. Am trecut pe acolo, cum trece toată lumea.”",
+    "guilty": true,
+    "pages": [
+      "La verificarea traseului s-a stabilit că Ica a coborât cu banca până la apă.",
+      "Echipa a documentat: scândura lipsă recuperată din ambarcațiunea ei.",
+      "Pescarul a văzut-o lansând banca."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că Ica a coborât cu banca până la apă. Eu vă spun că am fost doar martor.”",
+        "Își mută privirea spre ușă."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Strânge buzele înainte să răspundă."
+      ]
+    ],
+    "truth": "Încerca să construiască un ponton.",
+    "skin": "#dba16f",
+    "hair": "#5b3528",
+    "jacket": "#777049",
+    "mark": "bump",
+    "detail": "Fruntea are un cucui vizibil.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Cafelele de tablă",
+    "name": "Daria Spumă",
+    "role": "barista",
+    "charge": "A înlocuit jetoanele cafenelei cu falsuri?",
+    "statement": "„Eu pun inimioare în cafea, nu ștanțe în metal.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că au fost decontate jetoane în afara seriei.",
+      "Proba depusă la dosar: matrița pentru seria falsă găsită în sertarul ei încuiat.",
+      "Colegul a văzut-o turnând jetoanele noi în casă."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Mă pătez când curăț dozatorul.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "A fabricat jetoane ca să încaseze de două ori cafeaua de la festival.",
+    "skin": "#dba16f",
+    "hair": "#252122",
+    "jacket": "#85614b",
+    "mark": "ink",
+    "detail": "Pe guler se văd stropi închiși de culoare.",
+    "sweat": false,
+    "portrait": 0
+  },
+  {
+    "title": "Cenușă pe catifea",
+    "name": "Micu",
+    "role": "",
+    "charge": "A deteriorat costumul mascotă?",
+    "statement": "„Am venit să-mi fac treaba. Ancheta asta e primul lucru care mi-a stricat ziua.”",
+    "guilty": true,
+    "pages": [
+      "Raportul tehnic precizează că o lumânare fluorescentă fusese vândută lui Micu.",
+      "În dosar s-a depus: videoclipul lui cu lumânarea aprinsă pe mânecă.",
+      "Cameramana l-a avertizat înainte de filmare."
+    ],
+    "questions": [
+      [
+        "Cum explici ce apare în raport?",
+        "„Am înțeles că o lumânare fluorescentă fusese vândută lui Micu. Eu vă spun că am fost doar martor.”",
+        "Își coboară privirea."
+      ],
+      [
+        "Ce spui despre proba materială?",
+        "„Sunați la depozit și aflați exact când au ridicat-o. Asta ar trebui să lămurească totul.”",
+        "Își strânge buzele."
+      ]
+    ],
+    "truth": "A încercat o scenă de efect pentru o reclamă.",
+    "skin": "#e3aa82",
+    "hair": "#243336",
+    "jacket": "#777049",
+    "mark": "water",
+    "detail": "Pe umărul stâng se vede o pată udă.",
+    "sweat": true,
+    "portrait": 2
+  },
+  {
+    "title": "Morcovul de argint",
+    "name": "Oana Sfeclă",
+    "role": "horticultor",
+    "charge": "A ascuns premiul expoziției?",
+    "statement": "„Am transportat doar pământ pentru ghivece.”",
+    "guilty": true,
+    "pages": [
+      "În raport se precizează că ghiveciul ei avea baza modificată în acea dimineață.",
+      "Proba depusă la dosar: premiul sub fundul fals al ghiveciului ei.",
+      "Organizatorul a văzut-o acoperind premiul cu pământ."
+    ],
+    "questions": [
+      [
+        "Cum explici urma vizibilă?",
+        "„Așa se poartă gulerul după răsaduri.”",
+        "Își mută privirea într-o parte."
+      ],
+      [
+        "Ce spui despre martor?",
+        "„Probabil își amintește de mine, dar povestea sună mult mai bine în varianta mea.”",
+        "Face o pauză înainte să răspundă."
+      ]
+    ],
+    "truth": "A îngropat premiul ca să-l dezgroape în direct pe canalul ei.",
+    "skin": "#e3aa82",
+    "hair": "#5b3528",
+    "jacket": "#703744",
+    "mark": "dust",
+    "detail": "Pe rever și pe guler sunt urme de praf deschis.",
+    "sweat": false,
+    "portrait": 2
+  }
+];
+cases.push(...extraCases);
+
 const get = id => document.getElementById(id);
 const court = get('court');
 const ctx = court.getContext('2d');
 const pages = ['Poliție', 'Probe', 'Martori'];
+const progressKey = 'your-honor-progress';
 let index = 0;
 let score = 0;
+try {
+  const saved = JSON.parse(localStorage.getItem(progressKey));
+  if (Number.isInteger(saved?.index) && saved.index >= 0 && saved.index < cases.length &&
+      Number.isInteger(saved.score) && saved.score >= 0 && saved.score <= saved.index) {
+    ({ index, score } = saved);
+  }
+} catch {
+  // Play normally when storage is unavailable.
+}
 let asked = new Set();
 let seen = new Set();
 let listening = false;
@@ -161,7 +3475,7 @@ function openCase() {
   impactAt = -1000;
   get('progress').textContent = 'Dosar ' + (index + 1) + ' / ' + cases.length;
   get('case-name').textContent = data.title;
-  get('suspect').textContent = data.name + ' · ' + data.role;
+  get('suspect').textContent = data.role ? data.name + ' · ' + data.role : data.name;
   get('statement').textContent = data.charge;
   get('listen').textContent = 'Ascultă declarația';
   get('reaction').hidden = true;
@@ -258,6 +3572,11 @@ get('next').addEventListener('click', () => {
   get('result').close();
   index = (index + 1) % cases.length;
   if (!index) score = 0;
+  try {
+    localStorage.setItem(progressKey, JSON.stringify({ index, score }));
+  } catch {
+    // The current session still retains its progress.
+  }
   openCase();
   get('listen').focus();
 });
@@ -294,11 +3613,12 @@ function wood(x, y, w, h, light, dark) {
 
 function portrait(time) {
   const data = current();
+  const style = data.portrait ?? index;
   const blink = !motion.matches && (time % 3700 < 105 ||
-    (index === 1 && reaction === 0 && time % 700 < 110));
+    (style === 1 && reaction === 0 && time % 700 < 110));
   const glance = reaction === null ? Math.sin(time / 1200) * 1.6 :
-    [[-6, 2], [3, 0], [0, 5]][index][reaction];
-  const down = index === 2 && reaction === 1 ? 3 : 0;
+    [[-6, 2], [3, 0], [0, 5]][style][reaction];
+  const down = style === 2 && reaction === 1 ? 3 : 0;
   oval(0, 93, 108, 57, data.jacket);
   box(-19, 33, 38, 48, data.skin);
   polygon([[-35,53],[0,79],[35,53],[44,88],[0,100],[-43,88]], '#e4caa5');
@@ -308,14 +3628,14 @@ function portrait(time) {
   oval(0,-5,47,61,data.skin);
   oval(0,-43,46,24,data.hair);
   polygon([[-45,-48],[-49,-11],[-40,-9],[-29,-52],[21,-62],[41,-23],[48,-10],[46,-44]], data.hair);
-  if (index === 1) {
+  if (style === 1) {
     box(-54,-65,108,15,'#25333a');
     oval(0,-67,47,15,'#394956');
     box(-54,-54,108,4,'#8d744e');
   }
   for (const side of [-1,1]) {
     const x = side * 19;
-    const raised = index === 2 && reaction === 0 ? 5 : 0;
+    const raised = style === 2 && reaction === 0 ? 5 : 0;
     box(x-11,-18-raised,22,4,data.hair);
     oval(x,-6,12,blink ? 1 : 5,'#fff0d5');
     if (!blink) oval(x+glance,-6+down,3.2,3.5,'#28221d');
@@ -328,6 +3648,10 @@ function portrait(time) {
   }
   if (data.mark === 'flour') {
     for (let i = 0; i < 11; i++) oval(-26 + Math.sin(i * 3) * 10,68 + i * 1.45,3,2,i % 4 ? '#fff4df' : '#3b6591');
+  }
+  if (data.mark === 'dust' || data.mark === 'ink') {
+    const color = data.mark === 'dust' ? '#e7dac6' : '#442d58';
+    for (let i = 0; i < 10; i++) oval(-31 + Math.sin(i * 3) * 13, 68 + i * 2, 3, 2, color);
   }
   if (data.mark === 'water') oval(52,76,21,10,'#273c4a');
   if (data.mark === 'bump') oval(21,-30,10,7,'#b16b64');
